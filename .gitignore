@@ -1,0 +1,17 @@
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+
+# Go
+dnd
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS
+.DS_Store
